@@ -7,7 +7,7 @@
 <meta name="description" content="부산 서면 쥬디스태화 4층 한 층 전체, 297석 규모의 24시간 PC카페. 슈프림존·인피니티존·5인 팀룸·커플룸·1인석, 직접 만드는 식사 메뉴. 서면역 2번 출구 도보 4분.">
 <meta property="og:title" content="로떼PC 서면점 — 서면 최대 규모 24시간 PC카페">
 <meta property="og:description" content="쥬디스태화 4층 한 층 전체 · 297석 · 24시간 연중무휴 · 서면역 2번 출구 도보 4분">
-<meta property="og:image" content="img/hero.jpg">
+<meta property="og:image" content="img/sign.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d0c0a">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
@@ -43,9 +43,14 @@
 
   /* 첫 화면 */
   .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;padding:0 0 64px;overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:0;background:url(img/hero.jpg) center/cover no-repeat;transform:scale(1.04)}
+  .hero::before{content:"";position:absolute;inset:0;background:url(img/sign.jpg) 70% center/cover no-repeat;transform:scale(1.04)}
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,10,.25) 0%,rgba(13,12,10,.55) 45%,var(--bg) 100%)}
   .hero .wrap{position:relative;z-index:1;width:100%}
+  @media(max-width:760px){
+    .hero{min-height:auto;padding:calc(62vw - 30px) 0 48px}
+    .hero::before{bottom:auto;height:62vw;background-position:100% center;transform:none}
+    .hero::after{background:linear-gradient(180deg,rgba(13,12,10,0) 0,rgba(13,12,10,0) calc(62vw - 90px),var(--bg) 62vw,var(--bg) 100%)}
+  }
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
   .tag{border:1px solid rgba(242,184,75,.55);color:var(--gold2);background:rgba(13,12,10,.5);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
   .hero h1{font-size:clamp(36px,8.5vw,72px);line-height:1.1;font-weight:900;letter-spacing:-.03em;margin-bottom:16px}
@@ -99,6 +104,7 @@
   .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:30px}
   .gallery img{width:100%;height:100%;object-fit:cover;border-radius:10px;aspect-ratio:4/3}
   .gallery img.big{grid-column:span 2;grid-row:span 2}
+  .gallery img.wide{grid-column:span 2;aspect-ratio:8/3}
   @media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}}
 
   /* 오시는 길 */
@@ -110,7 +116,7 @@
   .loc dd{font-weight:600}
   .loc .btns{margin-top:22px}
   .loc .btn{flex:1;justify-content:center;font-size:15px;padding:13px 14px}
-  .loc .photo{border-radius:16px;background:url(img/corridor.jpg) center/cover;min-height:260px}
+  .loc .photo{border-radius:16px;background:url(img/entrance.jpg) center/cover;min-height:260px}
 
   footer{border-top:1px solid var(--line);padding:36px 0 30px;color:var(--mute);font-size:13px}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
@@ -170,34 +176,35 @@
 
     <div class="zones">
       <div class="zone hot">
-        <div class="ph" style="background-image:url(img/main.jpg)"></div>
+        <div class="ph" style="background-image:url(img/supreme.jpg)"></div>
         <div class="body">
           <div class="head"><h3>슈프림존</h3><span class="cnt">4석 · 룸</span></div>
-          <p>화이트룸·블랙룸. 집에서는 경험하기 어려운 최상급 게임 환경.</p>
+          <p>ROG 의자가 놓인 프라이빗 룸. 집에서는 경험하기 어려운 최상급 게임 환경.</p>
           <ul>
-            <li>AMD 9800X3D + RTX 5080 / 5090<span class="chk">확인 필요</span></li>
-            <li>360Hz · 600Hz 모니터<span class="chk">확인 필요</span></li>
+            <li>AMD 라이젠 9800X3D + RTX 5090</li>
+            <li>BenQ ZOWIE 600Hz 모니터</li>
+            <li>ROG Azoth Extreme 키보드 · ZOWIE EC3-CW 마우스</li>
           </ul>
         </div>
       </div>
       <div class="zone">
-        <div class="ph" style="background-image:url(img/zone.jpg)"></div>
+        <div class="ph" style="background-image:url(img/infinity.jpg)"></div>
         <div class="body">
           <div class="head"><h3>인피니티존</h3><span class="cnt">39석</span></div>
           <p>버튼 하나로 책상 높이를 바꾸는 모션 데스크. 오래 앉아도 편안합니다.</p>
-          <ul><li>높이 조절 모션 데스크</li><li>고사양 게이밍 PC<span class="chk">확인 필요</span></li></ul>
+          <ul><li>높이 조절 모션 데스크</li><li>RTX 5080 게이밍 PC<span class="chk">확인 필요</span></li></ul>
         </div>
       </div>
       <div class="zone">
         <div class="ph" style="background-image:url(img/team.jpg)"></div>
         <div class="body">
-          <div class="head"><h3>5인 팀룸</h3><span class="cnt">15석 · 5인실 3개</span></div>
+          <div class="head"><h3>5인 팀룸<span class="chk">사진 맞나요?</span></h3><span class="cnt">15석 · 5인실 3개</span></div>
           <p>친구들과 한 방에서. 클랜전·내전·대회 연습에 딱 맞는 팀 전용 룸.</p>
           <ul><li>문 닫히는 독립 룸</li><li>프리미엄 의자·장비</li></ul>
         </div>
       </div>
       <div class="zone">
-        <div class="ph" style="background-image:url(img/rooms.jpg)"></div>
+        <div class="ph" style="background-image:url(img/couple.jpg)"></div>
         <div class="body">
           <div class="head"><h3>커플룸</h3><span class="cnt">71석</span></div>
           <p>둘만의 프라이빗 공간. 룸이 많아 기다림이 적은, 서면 실내 데이트 코스.</p>
@@ -205,15 +212,15 @@
         </div>
       </div>
       <div class="zone">
-        <div class="ph" style="background-image:url(img/aisle.jpg)"></div>
+        <div class="ph" style="background-image:url(img/single.jpg)"></div>
         <div class="body">
-          <div class="head"><h3>1인 프라이빗석</h3><span class="cnt">31석</span></div>
+          <div class="head"><h3>1인 프라이빗석<span class="chk">사진 맞나요?</span></h3><span class="cnt">31석</span></div>
           <p>칸막이로 나뉜 나만의 자리. 혼자 와도 눈치 보지 않고 집중할 수 있어요.</p>
           <ul><li>1인 전용 부스</li></ul>
         </div>
       </div>
       <div class="zone">
-        <div class="ph" style="background-image:url(img/seat.jpg)"></div>
+        <div class="ph" style="background-image:url(img/general.jpg)"></div>
         <div class="body">
           <div class="head"><h3>일반석</h3><span class="cnt">137석</span></div>
           <p>넓은 간격의 쾌적한 일반석. 부담 없는 요금으로 충분한 사양.</p>
@@ -246,7 +253,7 @@
     <h2>게임만 하기엔 아까운 곳</h2>
     <p class="lead">PC방 음식이 아니라 식당 음식. 자리에서 주문하면 서빙 로봇이 가져다 드립니다.</p>
     <div class="feat">
-      <div class="f"><div class="ic">🍳</div><h4>직접 만드는 식사</h4><p>대부분의 메뉴를 매장에서 직접 조리하고, 소스까지 직접 만듭니다.</p></div>
+      <div class="f"><div class="ic">🍳</div><h4>직접 만드는 식사</h4><p>삼겹살 400g 점보삼겹정식부터 떡볶이까지. 매장에서 직접 조리합니다.</p></div>
       <div class="f"><div class="ic">🤖</div><h4>서빙 로봇</h4><p>룸 앞까지 로봇이 음식을 배달해 드려요.</p></div>
       <div class="f"><div class="ic">🚬</div><h4>흡연실 여러 곳</h4><p>층 곳곳에 흡연실이 있어 멀리 가지 않아도 됩니다.</p></div>
       <div class="f"><div class="ic">🛎️</div><h4>카운터 두 곳</h4><p>입구와 중간에 카운터가 있어 필요한 것을 바로 요청할 수 있어요.</p></div>
@@ -258,13 +265,15 @@
 <section id="photos" style="background:var(--bg2)">
   <div class="wrap">
     <div class="eyebrow">Gallery</div>
-    <h2>매장 둘러보기<span class="chk">사진 속 "RED FORCE" 간판 확인 필요</span></h2>
+    <h2>매장 둘러보기</h2>
     <div class="gallery">
-      <img class="big" src="img/wide.jpg" alt="로떼PC 서면점 좌석 전경" loading="lazy">
-      <img src="img/hero.jpg" alt="창가 쪽 긴 좌석 줄" loading="lazy">
-      <img src="img/lounge.jpg" alt="조명이 있는 좌석 구역" loading="lazy">
-      <img src="img/corridor.jpg" alt="룸이 이어진 복도" loading="lazy">
-      <img src="img/team.jpg" alt="5인 팀룸 입구" loading="lazy">
+      <img class="big" src="img/hero.jpg" alt="로떼PC 서면점 좌석 전경" loading="lazy">
+      <img src="img/welcome.jpg" alt="입구 안내판: 커플룸·1인석·5인팀룸·인피니티존·슈프림존" loading="lazy">
+      <img src="img/couple2.jpg" alt="커플룸 복도" loading="lazy">
+      <img src="img/robot.jpg" alt="서빙 로봇" loading="lazy">
+      <img src="img/supremeinfo.jpg" alt="슈프림존 사양 안내" loading="lazy">
+      <img class="wide" src="img/menu.jpg" alt="로떼 점보삼겹정식" loading="lazy">
+      <img class="wide" src="img/food.jpg" alt="떡볶이와 밥" loading="lazy">
     </div>
   </div>
 </section>
