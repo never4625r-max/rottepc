@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>로떼PC 서면점 | 서면 최대 규모 24시간 PC카페</title>
-<meta name="description" content="부산 서면 쥬디스태화 4층 한 층 전체, 297석 규모의 24시간 PC카페. 슈프림존·인피니티존·5인 팀룸·커플룸·1인석, 직접 만드는 식사 메뉴. 서면역 2번 출구 도보 4분.">
+<meta name="description" content="부산 서면 쥬디스태화 4층 한 층 전체, 297석 규모의 24시간 PC카페. RTX 5090·AMD 9800X3D·BenQ 600Hz 슈프림존. 슈프림존·인피니티존·5인 팀룸·커플룸·1인석, 직접 만드는 식사 메뉴. 서면역 2번 출구 도보 4분.">
 <meta property="og:title" content="로떼PC 서면점 — 서면 최대 규모 24시간 PC카페">
-<meta property="og:description" content="쥬디스태화 4층 한 층 전체 · 297석 · 24시간 연중무휴 · 서면역 2번 출구 도보 4분">
+<meta property="og:description" content="쥬디스태화 4층 한 층 전체 · RTX 5090 · 9800X3D · BenQ 600Hz · 297석 · 24시간 · 서면역 2번 출구 도보 4분">
 <meta property="og:image" content="img/sign.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d0c0a">
@@ -60,6 +60,32 @@
   .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:12px;font-weight:700;font-size:16px}
   .btn.gold{background:var(--gold);color:#1a1408}
   .btn.ghost{border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.3)}
+
+  /* 대표 사양 */
+  .spec{padding:0 0 40px}
+  .spec .panel{border:1px solid rgba(242,184,75,.6);border-radius:20px;overflow:hidden;background:var(--card);box-shadow:0 20px 60px -30px rgba(242,184,75,.55)}
+  .spec .intro{display:grid;grid-template-columns:1fr 340px;align-items:center}
+  .spec .shot{height:260px;order:2;background:linear-gradient(90deg,var(--card) 0,rgba(28,26,21,0) 30%),url(img/spec.jpg) 50% 25%/cover no-repeat}
+  .spec .txt{padding:24px}
+  .spec .txt h2{margin-bottom:6px}
+  .spec .trio{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+  .spec .it{padding:24px;border-left:1px solid var(--line)}
+  .spec .it:first-child{border-left:0}
+  .spec .it small{display:block;font-size:14px;font-weight:700;color:var(--mute)}
+  .spec .it b{display:block;font-size:clamp(34px,5vw,56px);line-height:1.1;font-weight:900;letter-spacing:-.03em;color:var(--gold);margin:4px 0 8px;white-space:nowrap}
+  .spec .it p{font-size:14.5px;color:#d8d0c0}
+  .spec .it .at{font-size:13px;font-weight:700;color:var(--gold2);margin-top:8px}
+  @media(max-width:760px){
+    .spec .intro{grid-template-columns:1fr}
+    .spec .shot{order:0;height:220px;background:linear-gradient(180deg,rgba(28,26,21,0) 65%,var(--card) 100%),url(img/spec.jpg) 50% 12%/cover no-repeat}
+    .spec .txt{padding:10px 20px 20px}
+    .spec .trio{grid-template-columns:1fr}
+    .spec .it{padding:18px 20px;border-left:0;border-top:1px solid var(--line)}
+    .spec .it:first-child{border-top:0}
+    .spec .it b{font-size:50px}
+  }
+  .zone li.key{font-size:16px;font-weight:800;color:var(--gold2)}
+  .zone li.key::before{top:.62em}
 
   /* 숫자 */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:-8px}
@@ -141,7 +167,7 @@
   <div class="wrap">
     <a class="logo" href="#"><b>ROTTE</b> PC<small>서면점</small></a>
     <nav class="menu">
-      <a href="#zones">좌석</a><a href="#price">요금</a><a href="#food">먹거리</a><a href="#photos">사진</a><a href="#map">오시는 길</a>
+      <a href="#spec">사양</a><a href="#zones">좌석</a><a href="#price">요금</a><a href="#food">먹거리</a><a href="#photos">사진</a><a href="#map">오시는 길</a>
     </nav>
   </div>
 </header>
@@ -149,6 +175,7 @@
 <section class="hero">
   <div class="wrap">
     <div class="tags">
+      <span class="tag" style="background:var(--gold);color:#1a1408;border-color:var(--gold);font-weight:800">RTX 5090 · 9800X3D · BenQ 600Hz</span>
       <span class="tag">24시간 연중무휴</span>
       <span class="tag">서면역 2번 출구 도보 4분</span>
       <span class="tag">쥬디스태화 4층</span>
@@ -158,6 +185,25 @@
     <div class="btns">
       <a class="btn gold" href="#zones">좌석 둘러보기</a>
       <a class="btn ghost" href="#map">오시는 길</a>
+    </div>
+  </div>
+</section>
+
+<section class="spec" id="spec">
+  <div class="wrap">
+    <div class="panel">
+      <div class="intro">
+      <div class="shot" role="img" aria-label="슈프림존 게이밍 PC와 ZOWIE 600Hz 안내판"></div>
+      <div class="txt">
+        <h2>슈프림존,<br>셋 다 갖췄습니다</h2>
+        <p class="lead">그래픽카드, CPU, 모니터까지 한 자리에 모은 4석 룸입니다.</p>
+      </div>
+      </div>
+      <div class="trio">
+        <div class="it"><small>그래픽카드 · GeForce</small><b>RTX 5090</b><p>고사양 게임도 높은 옵션으로 즐기는 그래픽카드.</p><p class="at">슈프림존</p></div>
+        <div class="it"><small>CPU · AMD 라이젠 7</small><b>9800X3D</b><p>프레임이 중요한 게임에 강한 게이밍 CPU.</p><p class="at">슈프림존 · 5인 팀룸 · 1인석</p></div>
+        <div class="it"><small>모니터 · BenQ ZOWIE</small><b>600Hz</b><p>1초에 최대 600번 바뀌는 화면. 빠른 움직임도 또렷하게.</p><p class="at">슈프림존</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -184,8 +230,9 @@
           <div class="head"><h3>슈프림존</h3><span class="cnt">4석 · 룸</span></div>
           <p>ROG 의자가 놓인 프라이빗 룸. 집에서는 경험하기 어려운 최상급 게임 환경.</p>
           <ul>
-            <li>AMD 라이젠 9800X3D + RTX 5090</li>
-            <li>BenQ ZOWIE 600Hz 모니터</li>
+            <li class="key">RTX 5090</li>
+            <li class="key">AMD 라이젠 9800X3D</li>
+            <li class="key">BenQ ZOWIE 600Hz</li>
             <li>ROG Azoth Extreme 키보드 · ZOWIE EC3-CW 마우스</li>
           </ul>
         </div>
@@ -203,7 +250,7 @@
         <div class="body">
           <div class="head"><h3>5인 팀룸</h3><span class="cnt">15석 · 5인실 3개</span></div>
           <p>친구들과 한 방에서. 클랜전·내전·대회 연습에 딱 맞는 팀 전용 룸.</p>
-          <ul><li>AMD 라이젠 9800X3D</li><li>문 닫히는 독립 룸</li><li>프리미엄 의자·장비</li></ul>
+          <ul><li class="key">AMD 라이젠 9800X3D</li><li>문 닫히는 독립 룸</li><li>프리미엄 의자·장비</li></ul>
         </div>
       </div>
       <div class="zone">
@@ -219,7 +266,7 @@
         <div class="body">
           <div class="head"><h3>1인 프라이빗석</h3><span class="cnt">31석</span></div>
           <p>칸막이로 나뉜 나만의 자리. 혼자 와도 눈치 보지 않고 집중할 수 있어요.</p>
-          <ul><li>AMD 라이젠 9800X3D</li><li>1인 전용 부스</li></ul>
+          <ul><li class="key">AMD 라이젠 9800X3D</li><li>1인 전용 부스</li></ul>
         </div>
       </div>
       <div class="zone">
