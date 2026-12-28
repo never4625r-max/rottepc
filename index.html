@@ -110,6 +110,9 @@
   .zone li::before{content:"";position:absolute;left:0;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
   .zone.hot{border-color:rgba(242,184,75,.6);box-shadow:0 0 0 1px rgba(242,184,75,.25),0 12px 40px -18px rgba(242,184,75,.45)}
 
+  .mem{display:inline-block;font-size:12px;font-weight:800;line-height:1.3;color:var(--gold2);border:1px solid var(--gold);border-radius:6px;padding:2px 7px;margin-left:8px;vertical-align:middle;white-space:nowrap;letter-spacing:0}
+  .mem[hidden]{display:none}
+
   /* 눌러 보는 배치도 */
   .finder{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;margin-top:32px;align-items:stretch}
   .finder .map{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px}
@@ -284,7 +287,7 @@
           <button type="button" data-z="general" aria-pressed="false">일반석</button>
         </div>
         <div aria-live="polite">
-          <div class="nm" id="fName">슈프림존 · 4석</div>
+          <div class="nm"><span id="fName">슈프림존 · 4석</span><span class="mem" id="fMem">회원전용</span></div>
           <div class="gpu" id="fGpu">RTX 5090</div>
           <dl>
             <dt>CPU</dt><dd id="fCpu">AMD 라이젠 9800X3D</dd>
@@ -295,13 +298,13 @@
         <div class="fee">1시간마다 추가 요금<b id="fFee">+1,000원</b></div>
       </div>
     </div>
-    <p class="note">배치도에서 구역을 누르면 사양과 추가 요금이 나옵니다. 배치도는 실제 크기와 다를 수 있습니다.</p>
+    <p class="note">배치도에서 구역을 누르면 사양과 추가 요금이 나옵니다. 배치도는 실제 크기와 다를 수 있습니다.<br>일반석은 누구나, 나머지 구역은 회원만 이용할 수 있습니다.</p>
 
     <div class="zones">
       <div class="zone hot">
         <div class="ph" style="background-image:url(img/supreme.jpg)"></div>
         <div class="body">
-          <div class="head"><h3>슈프림존</h3><span class="cnt">4석 · 룸</span></div>
+          <div class="head"><h3>슈프림존<span class="mem">회원전용</span></h3><span class="cnt">4석 · 룸</span></div>
           <p>ROG 의자가 놓인 프라이빗 룸. 집에서는 경험하기 어려운 최상급 게임 환경.</p>
           <ul>
             <li class="key">RTX 5090</li>
@@ -314,7 +317,7 @@
       <div class="zone">
         <div class="ph" style="background-image:url(img/infinity.jpg)"></div>
         <div class="body">
-          <div class="head"><h3>인피니티존</h3><span class="cnt">39석</span></div>
+          <div class="head"><h3>인피니티존<span class="mem">회원전용</span></h3><span class="cnt">39석</span></div>
           <p>버튼 하나로 책상 높이를 바꾸는 모션 데스크. 오래 앉아도 편안합니다.</p>
           <ul><li>높이 조절 모션 데스크</li><li>RTX 5080 게이밍 PC</li><li class="key">AMD 라이젠 9800X3D</li></ul>
         </div>
@@ -322,7 +325,7 @@
       <div class="zone">
         <div class="ph" style="background-image:url(img/v_team.jpg)"></div>
         <div class="body">
-          <div class="head"><h3>5인 팀룸</h3><span class="cnt">15석 · 5인실 3개</span></div>
+          <div class="head"><h3>5인 팀룸<span class="mem">회원전용</span></h3><span class="cnt">15석 · 5인실 3개</span></div>
           <p>친구들과 한 방에서. 클랜전·내전·대회 연습에 딱 맞는 팀 전용 룸.</p>
           <ul><li class="key">AMD 라이젠 9800X3D</li><li>문 닫히는 독립 룸</li><li>프리미엄 의자·장비</li></ul>
         </div>
@@ -330,7 +333,7 @@
       <div class="zone">
         <div class="ph" style="background-image:url(img/v_couple.jpg)"></div>
         <div class="body">
-          <div class="head"><h3>커플룸</h3><span class="cnt">35개 룸 · 71석</span></div>
+          <div class="head"><h3>커플룸<span class="mem">회원전용</span></h3><span class="cnt">35개 룸 · 71석</span></div>
           <p>둘만의 프라이빗 공간. 룸이 많아 기다림이 적은, 서면 실내 데이트 코스.</p>
           <ul><li>2인 독립 룸</li><li>AMD 라이젠 7800X3D 또는 인텔 12700K (룸마다 다름)</li></ul>
         </div>
@@ -338,7 +341,7 @@
       <div class="zone">
         <div class="ph" style="background-image:url(img/v_single.jpg)"></div>
         <div class="body">
-          <div class="head"><h3>1인 프라이빗석</h3><span class="cnt">31석</span></div>
+          <div class="head"><h3>1인 프라이빗석<span class="mem">회원전용</span></h3><span class="cnt">31석</span></div>
           <p>칸막이로 나뉜 나만의 자리. 혼자 와도 눈치 보지 않고 집중할 수 있어요.</p>
           <ul><li class="key">AMD 라이젠 9800X3D</li><li>1인 전용 부스</li></ul>
         </div>
@@ -369,10 +372,11 @@
     </div>
     <h3 style="font-size:18px;margin:32px 0 0">구역별 추가 요금 <span style="font-size:14px;color:var(--mute);font-weight:500">(1시간마다)</span></h3>
     <div class="price" style="margin-top:14px">
-      <div class="row"><b>커플룸 · 1인석 · 인피니티존</b><span class="v">+200원</span></div>
-      <div class="row"><b>5인 팀룸</b><span class="v">+500원</span></div>
-      <div class="row"><b>슈프림존</b><span class="v">+1,000원</span></div>
+      <div class="row"><span><b>커플룸 · 1인석 · 인피니티존</b><span class="mem">회원전용</span></span><span class="v">+200원</span></div>
+      <div class="row"><span><b>5인 팀룸</b><span class="mem">회원전용</span></span><span class="v">+500원</span></div>
+      <div class="row"><span><b>슈프림존</b><span class="mem">회원전용</span></span><span class="v">+1,000원</span></div>
     </div>
+    <p class="note">일반석은 추가 요금이 없고 비회원도 이용할 수 있습니다.</p>
   </div>
 </section>
 
@@ -462,6 +466,7 @@
     var t=e.target.closest('[data-z]'); if(!t) return;
     var k=t.getAttribute('data-z');
     ids.forEach(function(id,i){document.getElementById(id).textContent=Z[k][i]});
+    document.getElementById('fMem').hidden=(k==='general');
     box.querySelectorAll('.rm').forEach(function(g){g.classList.toggle('on',g.getAttribute('data-z')===k)});
     box.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-z')===k)});
   });
