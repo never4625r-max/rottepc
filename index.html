@@ -194,6 +194,19 @@
   .dock .map{border:1px solid rgba(255,255,255,.25)}
   @media(min-width:761px){.dock{display:none}body{padding-bottom:0}}
 </style>
+<style>/* 배경: 금빛 물결 */
+html{background:var(--bg)} body{background:transparent}
+body::before{content:"";position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;
+ background:linear-gradient(rgba(13,12,10,0.3),rgba(13,12,10,0.3)),url(img/bg_pc.webp) center/cover no-repeat}
+.hero::before{-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%);mask-image:linear-gradient(180deg,#000 45%,transparent 100%)}
+.hero::after{background:linear-gradient(180deg,rgba(13,12,10,.25),rgba(13,12,10,.5) 45%,rgba(13,12,10,0) 100%)}
+.zone,.f,.loc .box,.finder .info,.spec .panel{background:rgba(28,26,21,.88)}
+.stat,.price .row,.finder .map{background:rgba(22,20,15,.86)}
+:root{--mute:#c9c1b0} section,footer{text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 10px rgba(13,12,10,.85)} .btn.gold,.chips button[aria-pressed=true],.finder svg,.tag{text-shadow:none}
+@media(max-width:760px){body::before{background:linear-gradient(rgba(13,12,10,0.42),rgba(13,12,10,0.42)),url(img/bg_m.webp) center/cover no-repeat}
+.hero::before{-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+.hero::after{background:none}}
+</style>
 </head>
 <body>
 
@@ -358,7 +371,7 @@
   </div>
 </section>
 
-<section id="price" style="background:var(--bg2)">
+<section id="price" style="background:rgba(22,20,15,.45)">
   <div class="wrap">
     <div class="eyebrow">Price</div>
     <h2>요금 안내</h2>
@@ -401,7 +414,7 @@
   </div>
 </section>
 
-<section id="photos" style="background:var(--bg2)">
+<section id="photos" style="background:rgba(22,20,15,.45)">
   <div class="wrap">
     <div class="eyebrow">Gallery</div>
     <h2>매장 둘러보기</h2>
